@@ -42,7 +42,7 @@ jobs:
           terraform_wrapper: false
 
       - name: Configure read-only AWS credentials with GitHub OIDC
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           role-to-assume: arn:aws:iam::337909740274:role/cloudops-github-terraform-plan
           aws-region: ${{ env.AWS_REGION }}
