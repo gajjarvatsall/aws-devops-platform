@@ -63,7 +63,7 @@ jobs:
           persist-credentials: false
 
       - name: Configure application deployment AWS credentials with GitHub OIDC
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: arn:aws:iam::337909740274:role/cloudops-github-app-deploy
           aws-region: ${{ env.AWS_REGION }}
